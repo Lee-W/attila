@@ -1,3 +1,9 @@
+## v4.1.2 (2026-12-03)
+
+### Fix
+
+- **css**: keep copy buttons visible beside scrollable code
+
 ## v4.1.1 (2026-11-27)
 
 ### Fix
