@@ -1,3 +1,9 @@
+## v4.1.3 (2026-12-25)
+
+### Fix
+
+- **css**: keep code at the left and the copy button at the top right of code blocks
+
 ## v4.1.2 (2026-12-03)
 
 ### Fix
