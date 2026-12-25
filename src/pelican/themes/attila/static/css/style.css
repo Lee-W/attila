@@ -3119,9 +3119,16 @@ pagefind-modal {
 }
 
 .post-content pre:has(> .copy-btn) > code {
+  grid-column: 1;
+  grid-row: 1;
   margin: 0;
   padding: 10px 14px;
   line-height: 1.6;
+}
+
+.post-content pre:has(> .copy-btn) > .copy-btn {
+  grid-column: 2;
+  grid-row: 1;
 }
 
 /* Selectors carry .post-content so they outrank the generic
